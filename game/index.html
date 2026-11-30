@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit Hop — one button, one comet</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04060f;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #eafcff;
+  }
+  #wrap {
+    width: min(960px, 100vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #070b1a;
+    cursor: pointer;
+    touch-action: none;
+  }
+  #selftest {
+    position: fixed;
+    left: 8px;
+    bottom: 6px;
+    font: 12px monospace;
+    color: #5a6b85;
+  }
+  #foot {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #5a6b85;
+    text-align: center;
+  }
+  #foot b { color: #8fd8ef; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+</div>
+<div id="foot">ORBIT HOP — <b>SPACE</b> or <b>CLICK</b> to hop orbits &middot; dodge the rocks &middot; catch the stardust &middot; <b>P</b> pause &middot; <b>M</b> sound</div>
+<div id="selftest"></div>
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/comet.js"></script>
+<script src="src/hazards.js"></script>
+<script src="src/game.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

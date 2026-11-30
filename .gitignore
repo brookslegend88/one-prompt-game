@@ -1,0 +1,8 @@
+video.mp4
+video/
+presskit/
+out/
+out1/
+out2/
+*.log
+node_modules/
